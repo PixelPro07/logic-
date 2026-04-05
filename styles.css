@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #1a1a1a;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    background: #2a2a2a;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    max-width: 800px;
+    width: 90%;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #00ffff;
+}
+
+h1 {
+    color: #00ffff;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.score, .level, .timer {
+    display: inline-block;
+    margin: 0 1rem;
+    font-size: 1.2rem;
+    color: #00ffff;
+}
+
+.game-board {
+    background: #333;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+
+.pattern-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    min-height: 100px;
+}
+
+.pattern-item {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #00ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    background: #2a2a2a;
+    transition: all 0.3s ease;
+}
+
+.question {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #fff;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.option {
+    padding: 1rem;
+    border: 2px solid #00ffff;
+    border-radius: 8px;
+    background: #2a2a2a;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.option:hover {
+    background: #00ffff;
+    color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 255, 255, 0.3);
+}
+
+.controls {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+button {
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 0.5rem;
+}
+
+button:hover {
+    background: #00ffff;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+.game-over {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 2px solid #ff0000;
+}
+
+.rules {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 2px solid #00ffff;
+}
+
+.rules h3 {
+    color: #00ffff;
+    margin-bottom: 1rem;
+}
+
+.rules ul {
+    list-style-position: inside;
+    color: #ccc;
+}
+
+.rules li {
+    margin: 0.5rem 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.correct {
+    background: #00ff00 !important;
+    color: #000 !important;
+}
+
+.wrong {
+    background: #ff0000 !important;
+    color: #fff !important;
+}
